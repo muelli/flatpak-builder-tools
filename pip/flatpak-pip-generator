@@ -40,7 +40,7 @@ parser.add_argument('--build-isolation', action='store_true',
 parser.add_argument('--checker-data', action='store_true',
                     help='Include x-checker-data in output for the "Flatpak External Data Checker"')
 parser.add_argument('--output', '-o',
-                    help='Specify output file name')
+                    help='Specify output file name (.json suffix is added automatically)')
 parser.add_argument('--runtime',
                     help='Specify a flatpak to run pip inside of a sandbox, ensures python version compatibility')
 opts = parser.parse_args()
