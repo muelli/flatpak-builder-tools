@@ -118,6 +118,9 @@ modules:
   offline build, since plugin and compiler dependencies can depend on them.
 - Repository URLs must be `https` (`http` with `--allow-http`). Ivy locations
   that are anything else, for example `file:`, are an error.
+- The offline repository lives inside the build directory, so build steps that
+  scan the source tree can see it. Apache RAT (`rat-check`) failed on it in the
+  commons-cli validation; pass `-Drat.skip=true` or an equivalent flag.
 - `--verify` needs network access and can be slow on large caches.
 
 ## Development
