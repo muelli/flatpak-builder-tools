@@ -1,0 +1,4 @@
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0">
+  <localRepository>${user.dir}/repo</localRepository>
+  <offline>true</offline>
+</settings>

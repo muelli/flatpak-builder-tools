@@ -22,6 +22,9 @@
 
 /gradle/ @hadess
 
+/maven/ @muelli
+/.github/workflows/maven.yml @muelli
+
 /deno/ @sigmasd
 /.github/workflows/deno.yml @sigmasd
 /.github/workflows/publish-jsr.yml @sigmasd

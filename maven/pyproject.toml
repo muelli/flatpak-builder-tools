@@ -1,0 +1,46 @@
+[project]
+name = "flatpak_maven_generator"
+version = "0.0.1"
+description = "Generate flatpak-builder sources from an Ivy or Maven dependency cache"
+license = {text = "MIT"}
+readme = "readme.md"
+requires-python = "<4.0,>=3.10"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/flatpak/flatpak-builder-tools/tree/master/maven"
+Repository = "https://github.com/flatpak/flatpak-builder-tools.git"
+
+[dependency-groups]
+dev = [
+    "mypy<2.0.0,>=1.11.2",
+    "pytest<9.0.0,>=8.0.0",
+    "ruff<1.0.0,>=0.6.7",
+]
+
+[tool.ruff]
+line-length = 88
+include = ["*.py"]
+target-version = "py310"
+
+[tool.ruff.lint]
+preview = true
+extend-select = [
+  "B",
+  "ERA",
+  "I",
+  "PLE",
+  "PLW",
+  "W",
+]
+
+[tool.ruff.format]
+line-ending = "lf"
+quote-style = "double"
+
+[tool.mypy]
+strict = true
+show_error_codes = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

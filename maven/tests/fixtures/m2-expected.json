@@ -1,0 +1,37 @@
+[
+    {
+        "type": "file",
+        "url": "https://other.example.org/m2/org/junit/junit-bom/5.10.0/junit-bom-5.10.0.pom",
+        "sha256": "f1f59c2225ce9719977394c58b7f9609e44e1c81257200c9ca0a27bb76eead0f",
+        "dest": "repo/org/junit/junit-bom/5.10.0",
+        "dest-filename": "junit-bom-5.10.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://repo.example.org/maven2/org/apache/apache/30/apache-30.pom",
+        "sha256": "0a224fa3d6d6591a46ac6883a5da3c378f7248af6cad5093f234e08bd7557397",
+        "dest": "repo/org/apache/apache/30",
+        "dest-filename": "apache-30.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://repo.example.org/maven2/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar",
+        "sha256": "cdc5f1e52f90e5f7b9ea8d1b2154e68eacdfda4f22b54da5f8ad19cd77b38fa1",
+        "dest": "repo/org/apache/commons/commons-lang3/3.14.0",
+        "dest-filename": "commons-lang3-3.14.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://repo.example.org/maven2/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.pom",
+        "sha256": "40c9ee3ad7971dbf58b4cc0bd74938c9fb0b337febb05421d53d18adadb5bf48",
+        "dest": "repo/org/apache/commons/commons-lang3/3.14.0",
+        "dest-filename": "commons-lang3-3.14.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://repo.example.org/maven2/org/apache/commons/commons-parent/64/commons-parent-64.pom",
+        "sha256": "17c163edcd330fda17cff258039c10c9b5ab83abeaccfe6298490d0648a7c3ed",
+        "dest": "repo/org/apache/commons/commons-parent/64",
+        "dest-filename": "commons-parent-64.pom"
+    }
+]

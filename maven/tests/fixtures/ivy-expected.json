@@ -1,0 +1,44 @@
+[
+    {
+        "type": "file",
+        "url": "https://repo.example.org/maven2/org/apache/apache/30/apache-30.pom",
+        "sha256": "f328d4ed7aab03e0e6a9ce4e1031029ba5a2800d15dea2683491b209d6d66a71",
+        "dest": "offline-repo/org/apache/apache/30",
+        "dest-filename": "apache-30.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://repo.example.org/maven2/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0-sources.jar",
+        "sha256": "3a5a4db73b386eb9f14602bcf69b838055c022843a65bf7cf74f67397a452ce1",
+        "dest": "offline-repo/org/apache/commons/commons-lang3/3.14.0",
+        "dest-filename": "commons-lang3-3.14.0-sources.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://repo.example.org/maven2/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar",
+        "sha256": "d1503a847b12d8406361042ed0b0cbdbaecb7affbe1153d81a297affee468ab6",
+        "dest": "offline-repo/org/apache/commons/commons-lang3/3.14.0",
+        "dest-filename": "commons-lang3-3.14.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://repo.example.org/maven2/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.pom",
+        "sha256": "51c42b285bbcac52b348b51b8df5067daa28a78f74ceab1f473a8b9dc789a160",
+        "dest": "offline-repo/org/apache/commons/commons-lang3/3.14.0",
+        "dest-filename": "commons-lang3-3.14.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://repo.example.org/maven2/org/apache/commons/commons-parent/64/commons-parent-64.pom",
+        "sha256": "ba09cf2438ea68849a272b08b04b77cc370d0db4e5ac864b8bfcd37e8000551f",
+        "dest": "offline-repo/org/apache/commons/commons-parent/64",
+        "dest-filename": "commons-parent-64.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://repo.example.org/maven2/org/junit/junit-bom/5.10.0/junit-bom-5.10.0.pom",
+        "sha256": "da171a42135494d5915bf74ef10fe5ef1613374525ecde98cdff298e80fd81c1",
+        "dest": "offline-repo/org/junit/junit-bom/5.10.0",
+        "dest-filename": "junit-bom-5.10.0.pom"
+    }
+]

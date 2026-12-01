@@ -28,6 +28,10 @@ gradle:
 - changed-files:
   - any-glob-to-any-file: gradle/**
 
+maven:
+- changed-files:
+  - any-glob-to-any-file: maven/**
+
 node:
 - changed-files:
   - any-glob-to-any-file: node/**
